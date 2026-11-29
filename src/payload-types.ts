@@ -395,9 +395,6 @@ export interface Booking {
   name: string;
   email: string;
   note?: string | null;
-  /**
-   * The repairs requested with this booking.
-   */
   repairs?: (number | Repair)[] | null;
   /**
    * The member who was logged in when they booked (members' area only).

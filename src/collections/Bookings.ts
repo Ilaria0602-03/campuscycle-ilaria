@@ -63,9 +63,6 @@ export const Bookings: CollectionConfig = {
       type: 'relationship',
       relationTo: 'repairs',
       hasMany: true,
-      admin: {
-        description: 'The repairs requested with this booking.',
-      },
     },
     // The optional members' area (src/lib/membersArea.ts): the member who was logged in when they
     // booked. Only the booking form's server code fills it in, from the log-in cookie, never from what
