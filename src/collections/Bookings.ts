@@ -44,15 +44,6 @@ export const Bookings: CollectionConfig = {
       },
     },
     {
-      name: 'repairs',
-      type: 'relationship',
-      relationTo: 'repairs',
-      hasMany: true,
-      admin: {
-        description: 'The repairs requested with this booking.',
-     },
-    },
-    {
       name: 'name',
       type: 'text',
       required: true,
@@ -67,7 +58,15 @@ export const Bookings: CollectionConfig = {
       type: 'textarea',
     },
     // Add new booking fields here.
-
+    {
+      name: 'repairs',
+      type: 'relationship',
+      relationTo: 'repairs',
+      hasMany: true,
+      admin: {
+        description: 'The repairs requested with this booking.',
+      },
+    },
     // The optional members' area (src/lib/membersArea.ts): the member who was logged in when they
     // booked. Only the booking form's server code fills it in, from the log-in cookie, never from what
     // the form sends. Empty for every booking made without logging in, and always while the area is off.

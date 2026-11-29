@@ -20,15 +20,15 @@ export const Repairs: CollectionConfig = {
       name: 'description',
       type: 'textarea',
     },
-    {
-  name: 'bookings',
-  type: 'join',
-  collection: 'bookings',
-  on: 'repairs',
-  access: {
-    read: editorsOnlyField,
-  },
-},
     // Add new repair fields here.
+    {
+      name: 'bookings',
+      type: 'join',
+      collection: 'bookings',
+      on: 'repairs',
+      access: {
+        read: editorsOnlyField,
+      },
+    },
   ],
 }
